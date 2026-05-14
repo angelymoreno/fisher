@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ANOVA - F de Fisher</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>ANOVA - F de Fisher</h1>
+
+        <h2>Comparación de Fertilizantes</h2>
+
+        <table>
+
+            <tr>
+                <th>Fertilizante A</th>
+                <th>Fertilizante B</th>
+                <th>Fertilizante C</th>
+                <th>Fertilizante D</th>
+            </tr>
+
+            <tr>
+                <td>45</td>
+                <td>52</td>
+                <td>60</td>
+                <td>65</td>
+            </tr>
+
+            <tr>
+                <td>47</td>
+                <td>50</td>
+                <td>59</td>
+                <td>67</td>
+            </tr>
+
+            <tr>
+                <td>46</td>
+                <td>53</td>
+                <td>61</td>
+                <td>66</td>
+            </tr>
+
+            <tr>
+                <td>48</td>
+                <td>51</td>
+                <td>62</td>
+                <td>68</td>
+            </tr>
+
+        </table>
+
+        <button onclick="calcularFisher()">
+            Calcular ANOVA
+        </button>
+
+        <div id="resultado"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
